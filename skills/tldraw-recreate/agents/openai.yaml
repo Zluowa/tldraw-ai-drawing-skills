@@ -1,0 +1,4 @@
+interface:
+  display_name: "tldraw Recreate"
+  short_description: "Rebuild references as faithful editable tldraw art"
+  default_prompt: "Use $tldraw-recreate to rebuild this reference in the live tldraw canvas with measured geometry, sampled colors, and editable parts."

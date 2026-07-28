@@ -1,0 +1,26 @@
+.DS_Store
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+.env.*
+!.env.example
+
+# Local tldraw state and project archives
+*.tldraw
+*.sqlite
+*.sqlite-wal
+*.sqlite-shm
+server.json
+
+# Raw/private working media; curated public examples may be force-added later
+examples/raw/
+examples/private/
+*.tmp
+*.bak
+
+# Common editor artifacts
+.idea/
+.vscode/
+*~

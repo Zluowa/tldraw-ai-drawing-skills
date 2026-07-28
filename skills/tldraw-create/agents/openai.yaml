@@ -1,0 +1,4 @@
+interface:
+  display_name: "tldraw Create"
+  short_description: "Create polished, editable visuals in live tldraw"
+  default_prompt: "Use $tldraw-create to turn my brief or selected sketch into a polished, editable tldraw composition."
